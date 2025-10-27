@@ -1,0 +1,15 @@
+/* Enable hover only on non-touch devices */
+@mixin HoverOnTouch {
+    @media (hover: hover) and (pointer: fine) {
+        // TODO adjust the selector if needed
+        &::hover {
+            @content
+        }
+    };
+};
+
+@mixin Breakpoint($size) {
+    @media screen and (width >= $size) {
+        @content
+    }
+};

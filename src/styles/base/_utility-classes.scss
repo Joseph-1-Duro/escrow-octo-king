@@ -1,0 +1,31 @@
+.flex {
+    display: flex;
+
+    &-jc-sb {
+        justify-content: space-between;
+    }
+
+    &-aic {
+        align-items: center;
+    }
+}
+
+.grid {
+    display: grid;
+}
+
+.content-wrapper {
+    // modify the max-width with variable and inline css
+    margin-inline: auto;
+    width: min(1280px, 100% - 3rem);
+}
+
+// screen-reader only
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+}

@@ -1,0 +1,11 @@
+.bg-shallow {
+    position: absolute;
+    width: 50%;
+    right: 0;
+    top: 0;
+    width: 50vw;
+    height: 60vh;
+    border-bottom-left-radius: 25%;
+    background-color: hsl(207, 33%, 95%);
+    z-index: -5;
+}
